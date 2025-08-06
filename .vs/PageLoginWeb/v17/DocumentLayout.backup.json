@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|c:\\users\\rushikesh\\desktop\\angular backend\\pageloginweb\\pageloginweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|solutionrelative:pageloginweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|c:\\users\\rushikesh\\desktop\\angular backend\\pageloginweb\\pageloginweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|solutionrelative:pageloginweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|c:\\users\\rushikesh\\desktop\\angular backend\\pageloginweb\\pageloginweb\\models\\platform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|solutionrelative:pageloginweb\\models\\platform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|c:\\users\\rushikesh\\desktop\\angular backend\\pageloginweb\\pageloginweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|solutionrelative:pageloginweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|c:\\users\\rushikesh\\desktop\\angular backend\\pageloginweb\\pageloginweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|solutionrelative:pageloginweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|c:\\users\\rushikesh\\desktop\\angular backend\\pageloginweb\\pageloginweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|solutionrelative:pageloginweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|c:\\users\\rushikesh\\desktop\\angular backend\\pageloginweb\\pageloginweb\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45ABFF23-3787-47C4-BB3E-132D06C021AC}|PageLoginWeb\\PageLoginWeb.csproj|solutionrelative:pageloginweb\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Program.cs",
+              "RelativeDocumentMoniker": "PageLoginWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Program.cs",
+              "RelativeToolTip": "PageLoginWeb\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T14:31:28.119Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PageLoginWeb\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PageLoginWeb\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T14:58:42.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Platform.cs",
+              "DocumentMoniker": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Models\\Platform.cs",
+              "RelativeDocumentMoniker": "PageLoginWeb\\Models\\Platform.cs",
+              "ToolTip": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Models\\Platform.cs",
+              "RelativeToolTip": "PageLoginWeb\\Models\\Platform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T14:57:57.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "PageLoginWeb\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Controllers\\UserController.cs",
+              "RelativeToolTip": "PageLoginWeb\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:20:38.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Models\\User.cs",
+              "RelativeDocumentMoniker": "PageLoginWeb\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Models\\User.cs",
+              "RelativeToolTip": "PageLoginWeb\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:18:22.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "PageLoginWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\appsettings.json",
+              "RelativeToolTip": "PageLoginWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T14:47:14.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "PageLoginWeb\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\RUSHIKESH\\Desktop\\Angular backend\\PageLoginWeb\\PageLoginWeb\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "PageLoginWeb\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:51:19.848Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
