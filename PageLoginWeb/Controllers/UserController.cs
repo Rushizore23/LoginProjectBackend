@@ -21,7 +21,7 @@ namespace PageLoginWeb.Controllers
             _config = config;
         }
 
-        // ✅ 1. Sign Up API - Create User
+        // ✅ Create User API
         [HttpPost("CreateUser")]
         public IActionResult Create(User user)
         {
@@ -48,37 +48,130 @@ namespace PageLoginWeb.Controllers
             }
         }
 
-        // ✅ 2. Login API - Verify User Credentials
+        // ✅ Login or Resend OTP API
         [HttpPost("Login")]
         public IActionResult Login([FromBody] LoginRequest login)
         {
-            Console.WriteLine("Login Attempt: NID = " + login.NID + ", Password = " + login.Password);
-
-            var connString = _config.GetConnectionString("MyDBConnection"); // ✅ ADD THIS LINE
-
-
+            var connString = _config.GetConnectionString("MyDBConnection");
 
             using (SqlConnection conn = new SqlConnection(connString))
             {
-                string query = "SELECT COUNT(*) FROM Users WHERE NID = @NID AND Password = @Password";
-                using (SqlCommand cmd = new SqlCommand(query, conn))
+                conn.Open();
+
+                // If password is empty, treat as "Resend OTP"
+                if (string.IsNullOrEmpty(login.Password))
+                {
+                    // Check if user exists
+                    string userExistsQuery = "SELECT COUNT(*) FROM Users WHERE NID = @NID";
+                    using (SqlCommand userCmd = new SqlCommand(userExistsQuery, conn))
+                    {
+                        userCmd.Parameters.AddWithValue("@NID", login.NID);
+                        int count = (int)userCmd.ExecuteScalar();
+                        if (count == 0)
+                        {
+                            conn.Close();
+                            return Ok(new { success = false, message = "User not found" });
+                        }
+                    }
+
+                    GenerateAndStoreOtp(conn, login.NID);
+                    conn.Close();
+                    return Ok(new { success = true, message = "OTP resent" });
+                }
+
+                // Normal login flow
+                string userCheckQuery = "SELECT COUNT(*) FROM Users WHERE NID = @NID AND Password = @Password";
+                using (SqlCommand cmd = new SqlCommand(userCheckQuery, conn))
                 {
                     cmd.Parameters.AddWithValue("@NID", login.NID);
                     cmd.Parameters.AddWithValue("@Password", login.Password);
 
-                    conn.Open();
                     int userCount = (int)cmd.ExecuteScalar();
-                    conn.Close();
 
                     if (userCount > 0)
-                        return Ok(new { success = true });
-                    else
-                        return Ok(new { success = false });
+                    {
+                        GenerateAndStoreOtp(conn, login.NID);
+                        conn.Close();
+                        return Ok(new { success = true, message = "OTP sent" });
+                    }
+
+                    conn.Close();
+                    return Ok(new { success = false, message = "Invalid credentials" });
                 }
             }
         }
 
-        // ✅ 3. Get Platforms for a specific NID
+        // ✅ Validate OTP API
+        [HttpPost("ValidateOTP")]
+        public IActionResult ValidateOTP([FromBody] OTPRequest request)
+        {
+            var connString = _config.GetConnectionString("MyDBConnection");
+
+            using (SqlConnection conn = new SqlConnection(connString))
+            {
+                string otpQuery = @"
+                    SELECT TOP 1 OTP, ExpiryTime
+                    FROM OtpEntry
+                    WHERE NID = @NID
+                    ORDER BY ID DESC"; // Get latest OTP
+
+                using (SqlCommand cmd = new SqlCommand(otpQuery, conn))
+                {
+                    cmd.Parameters.AddWithValue("@NID", request.NID);
+                    conn.Open();
+
+                    SqlDataReader reader = cmd.ExecuteReader();
+                    if (reader.Read())
+                    {
+                        string dbOtp = reader["OTP"].ToString();
+                        DateTime expiryTime = Convert.ToDateTime(reader["ExpiryTime"]);
+                        DateTime currentTime = DateTime.Now;
+
+                        if (currentTime > expiryTime)
+                        {
+                            conn.Close();
+                            return BadRequest(new { success = false, message = "OTP expired" });
+                        }
+
+                        if (dbOtp == request.OTP)
+                        {
+                            conn.Close();
+                            return Ok(new { success = true, message = "OTP validated" });
+                        }
+                        else
+                        {
+                            conn.Close();
+                            return BadRequest(new { success = false, message = "Invalid OTP" });
+                        }
+                    }
+                    else
+                    {
+                        conn.Close();
+                        return BadRequest(new { success = false, message = "No OTP found" });
+                    }
+                }
+            }
+        }
+
+        // ✅ Shared method to generate/store OTP
+        private void GenerateAndStoreOtp(SqlConnection conn, string nid)
+        {
+            var otp = new Random().Next(100000, 999999).ToString();
+            var expiryTime = DateTime.Now.AddSeconds(30); // ⏱ 30s OTP validity
+
+            string insertOtpQuery = "INSERT INTO OtpEntry (NID, OTP, ExpiryTime) VALUES (@NID, @OTP, @ExpiryTime)";
+            using (SqlCommand insertCmd = new SqlCommand(insertOtpQuery, conn))
+            {
+                insertCmd.Parameters.AddWithValue("@NID", nid);
+                insertCmd.Parameters.AddWithValue("@OTP", otp);
+                insertCmd.Parameters.AddWithValue("@ExpiryTime", expiryTime);
+                insertCmd.ExecuteNonQuery();
+            }
+
+            Console.WriteLine($"[Debug] OTP for {nid}: {otp}");
+        }
+
+        // ✅ Get platforms by NID
         [HttpGet("GetPlatformsByNID/{nid}")]
         public IActionResult GetPlatformsByNID(string nid)
         {
@@ -111,7 +204,7 @@ namespace PageLoginWeb.Controllers
             return Ok(platforms);
         }
 
-        // ✅ 4. NEW: Get User Name by NID
+        // ✅ Get username by NID
         [HttpGet("GetUserName/{nid}")]
         public IActionResult GetUserName(string nid)
         {
@@ -139,8 +232,18 @@ namespace PageLoginWeb.Controllers
                 return NotFound();
         }
     }
+
+    // ✅ DTOs
+    public class OTPRequest
+    {
+        public string NID { get; set; }
+        public string OTP { get; set; }
+    }
+
+    public class LoginRequest
+    {
+        public string NID { get; set; }
+        public string Password { get; set; }
+    }
 }
-
-
-
-/*https://localhost:7292*/
+    

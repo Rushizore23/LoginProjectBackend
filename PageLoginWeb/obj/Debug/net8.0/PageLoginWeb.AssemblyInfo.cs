@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PageLoginWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d15df0449e2c603e5f44c7aeec1f7c3acae6e03")]
 [assembly: System.Reflection.AssemblyProductAttribute("PageLoginWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PageLoginWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

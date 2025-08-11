@@ -57,7 +57,23 @@
     "Parameters": [
       {
         "Name": "login",
-        "Type": "PageLoginWeb.Models.LoginRequest",
+        "Type": "PageLoginWeb.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PageLoginWeb.Controllers.UserController",
+    "Method": "ValidateOTP",
+    "RelativePath": "api/User/ValidateOTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PageLoginWeb.Controllers.OTPRequest",
         "IsRequired": true
       }
     ],
